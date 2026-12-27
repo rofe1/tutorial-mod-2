@@ -1,0 +1,8 @@
+// 1.21.10	-999999999-01-01T00:00:00	tutorial mod #2/Tags for minecraft:block
+1498f31de393e6cd8c7ce7339c4946d812a65361 data/minecraft/tags/block/fence_gates.json
+ba1f8cbd04e9dc3b4e398f73a91cc05ae1ec54ee data/minecraft/tags/block/fences.json
+3bea915c442c3e023ab4f37fdbf597126022aac8 data/minecraft/tags/block/mineable/pickaxe.json
+50c208f991c61adc61dabf6aee19492882b31dc9 data/minecraft/tags/block/needs_diamond_tool.json
+b6eee1d8779ec36a1fcbec5eed4179096b170200 data/minecraft/tags/block/needs_iron_tool.json
+ee6b82dda05c5ecf9dff65a66754f2b6e71f38c5 data/minecraft/tags/block/walls.json
+518a0d5562c60f6c3465bad25845cb75fbf9ba8d data/tutorial-mod-2/tags/block/needs_pink_garnet_tool.json

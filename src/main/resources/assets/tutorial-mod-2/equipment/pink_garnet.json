@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tutorial-mod-2:pink_garnet"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tutorial-mod-2:pink_garnet"
+      }
+    ]
+  }
+}

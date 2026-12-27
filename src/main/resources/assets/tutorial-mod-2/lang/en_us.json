@@ -1,0 +1,73 @@
+{
+  "item.tutorial-mod-2.pink_garnet": "Pink Garnet",
+  "item.tutorial-mod-2.raw_pink_garnet": "Raw Pink Garnet",
+  "item.tutorial-mod-2.chisel": "Chisel",
+  "item.tutorial-mod-2.cauliflower": "Cauliflower",
+  "item.tutorial-mod-2.starlight_ashes": "Starlight Ashes",
+
+  "item.tutorial-mod-2.pink_garnet_sword": "Pink Garnet Sword",
+  "item.tutorial-mod-2.pink_garnet_pickaxe": "Pink Garnet Pickaxe",
+  "item.tutorial-mod-2.pink_garnet_shovel": "Pink Garnet Shovel",
+  "item.tutorial-mod-2.pink_garnet_axe": "Pink Garnet Axe",
+  "item.tutorial-mod-2.pink_garnet_hoe": "Pink Garnet Hoe",
+
+  "item.tutorial-mod-2.pink_garnet_hammer":"Pink Garnet Hammer",
+
+  "item.tutorial-mod-2.pink_garnet_helmet": "Pink Garnet Helmet",
+  "item.tutorial-mod-2.pink_garnet_chestplate": "Pink Garnet Chestplate",
+  "item.tutorial-mod-2.pink_garnet_leggings": "Pink Garnet Leggings",
+  "item.tutorial-mod-2.pink_garnet_boots": "Pink Garnet Boots",
+
+  "item.tutorial-mod-2.magic_block": "Magic Block",
+  "item.tutorial-mod-2.pink_garnet_block": "Block of Pink Garnet",
+  "item.tutorial-mod-2.raw_pink_garnet_block": "Block of Raw Pink Garnet",
+  "item.tutorial-mod-2.pink_garnet_ore": "Pink Garnet Ore",
+  "item.tutorial-mod-2.pink_garnet_deepslate_ore": "Pink Garnet Deepslate Ore",
+
+  "item.tutorial-mod-2.pink_garnet_stairs": "Pink Garnet Stairs",
+  "item.tutorial-mod-2.pink_garnet_slab": "Pink Garnet Slab",
+
+  "item.tutorial-mod-2.pink_garnet_button": "Pink Garnet Button",
+  "item.tutorial-mod-2.pink_garnet_pressure_plate": "Pink Garnet Pressure Plate",
+
+  "item.tutorial-mod-2.pink_garnet_fence": "Pink Garnet Fence",
+  "item.tutorial-mod-2.pink_garnet_fence_gate": "Pink Garnet Fence Gate",
+  "item.tutorial-mod-2.pink_garnet_wall": "Pink Garnet Wall",
+
+  "item.tutorial-mod-2.pink_garnet_door": "Pink Garnet Door",
+  "item.tutorial-mod-2.pink_garnet_trapdoor": "Pink Garnet Trapdoor",
+
+  "item.tutorial-mod-2.pink_garnet_lamp": "Pink Garnet Lamp",
+
+  "block.tutorial-mod-2.pink_garnet_block": "Block of Pink Garnet",
+  "block.tutorial-mod-2.raw_pink_garnet_block": "Block of Raw Pink Garnet",
+  "block.tutorial-mod-2.pink_garnet_ore": "Pink Garnet Ore",
+  "block.tutorial-mod-2.pink_garnet_deepslate_ore": "Pink Garnet Deepslate Ore",
+
+  "itemgroup.tutorial-mod-2.pink_garnet_items": "Pink Garnet Items",
+  "itemgroup.tutorial-mod-2.pink_garnet_blocks": "Pink Garnet Blocks",
+
+  "itemgroup.tutorial-mod-2.magic_block": "Magic Block",
+
+  "block.tutorial-mod-2.pink_garnet_stairs": "Pink Garnet Stairs",
+  "block.tutorial-mod-2.pink_garnet_slab": "Pink Garnet Slab",
+
+  "block.tutorial-mod-2.pink_garnet_button": "Pink Garnet Button",
+  "block.tutorial-mod-2.pink_garnet_pressure_plate": "Pink Garnet Pressure Plate",
+
+  "block.tutorial-mod-2.pink_garnet_fence": "Pink Garnet Fence",
+  "block.tutorial-mod-2.pink_garnet_fence_gate": "Pink Garnet Fence Gate",
+  "block.tutorial-mod-2.pink_garnet_wall": "Pink Garnet Wall",
+
+  "block.tutorial-mod-2.pink_garnet_door": "Pink Garnet Door",
+  "block.tutorial-mod-2.pink_garnet_trapdoor": "Pink Garnet Trapdoor",
+
+  "block.tutorial-mod-2.pink_garnet_lamp": "Pink Garnet Lamp",
+
+  "tooltip.tutorial-mod-2.magic_block.tooltip": "This block is very, very §9MAGICAL§r",
+
+  "tooltip.tutorial-mod-2.chisel.shift_down": "This Item chisels blocks into Bricks!",
+  "tooltip.tutorial-mod-2.chisel": "Press §eShift§r for more Information!",
+
+  "tooltip.tutorial-mod-2.cauliflower.tooltip": "This is delicious"
+}

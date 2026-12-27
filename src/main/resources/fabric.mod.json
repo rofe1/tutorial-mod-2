@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorial-mod-2",
+	"version": "${version}",
+	"name": "tutorial mod #2",
+	"description": "mod",
+	"authors": [
+		"rofe"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tutorial-mod-2/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"rofe.tutorial.net.TutorialMod2"
+		],
+		"fabric-datagen": [
+			"rofe.tutorial.net.TutorialMod2DataGenerator"
+		],
+		"client": [
+			"rofe.tutorial.TutorialModClient"
+		]
+	},
+	"mixins": [
+		"tutorial-mod-2.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

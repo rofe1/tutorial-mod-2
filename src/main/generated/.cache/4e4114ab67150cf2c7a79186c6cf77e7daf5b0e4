@@ -1,0 +1,15 @@
+// 1.21.10	-999999999-01-01T00:00:00	tutorial mod #2/Block Loot Tables
+3e73f7a907b4f9cd65ece84a0f0848531a6899c4 data/tutorial-mod-2/loot_table/blocks/magic_block.json
+3aeda2d679498b0109ba3be4dbd38f47f8a8cdfc data/tutorial-mod-2/loot_table/blocks/pink_garnet_block.json
+cc3e9713bc97ea56eedbf75c89516cf589f2b27c data/tutorial-mod-2/loot_table/blocks/pink_garnet_button.json
+5d37ca6ea9529d9d5451e3cb949bd28dfce77a29 data/tutorial-mod-2/loot_table/blocks/pink_garnet_deepslate_ore.json
+993316962edea532f648ed2c76733a06d0856f61 data/tutorial-mod-2/loot_table/blocks/pink_garnet_door.json
+8aa35cdb8ec4ee63f1502927b8847b91e11df971 data/tutorial-mod-2/loot_table/blocks/pink_garnet_fence.json
+93bff1dafc25af4a219b4f3f6faac9131e4bdc40 data/tutorial-mod-2/loot_table/blocks/pink_garnet_fence_gate.json
+73851b3f167b5b62a3ec0e2b9ac77af6595e9e48 data/tutorial-mod-2/loot_table/blocks/pink_garnet_ore.json
+314f06cf852b93e228c1bb06ef91ec0745db22b9 data/tutorial-mod-2/loot_table/blocks/pink_garnet_pressure_plate.json
+cc0334b393a13086329ac98b9e82c0261b7f0536 data/tutorial-mod-2/loot_table/blocks/pink_garnet_slab.json
+97c245931686bb29f0a7148a863bf074abbe5211 data/tutorial-mod-2/loot_table/blocks/pink_garnet_stairs.json
+682a9e248028ecc2ffe72850ee67577de3206511 data/tutorial-mod-2/loot_table/blocks/pink_garnet_trapdoor.json
+2de781fc12106d59d2ed81bcbced44d6d7d2b0ce data/tutorial-mod-2/loot_table/blocks/pink_garnet_wall.json
+671338813c242d602b25c9b5bfcd7e82d924d198 data/tutorial-mod-2/loot_table/blocks/raw_pink_garnet_block.json
